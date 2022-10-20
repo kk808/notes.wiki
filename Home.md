@@ -1,1 +1,1 @@
-Welcome to the kk wiki!
+Notes
